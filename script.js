@@ -2,17 +2,16 @@
   "use strict";
 
   /* ==========================================================================
-     1. Constants & Animation Timing (Calm, Unhurried Pace)
+     1. Constants & Calm Animation Timing
      ========================================================================== */
   const STORAGE_KEY = "luthfi_portfolio_lang";
   const FILTER_KEYS = ["all", "js", "web", "mobile", "desktop"];
 
   const ANIM_TIMING = {
-    WORD_STAGGER_MS: 145,
     CARD_STAGGER_MS: 130,
     PROCESS_STAGGER_MS: 135,
     ROLE_CYCLE_MS: 5600,
-    ROLE_FADE_MS: 1050,
+    ROLE_FADE_MS: 1100,
   };
 
   /* ==========================================================================
@@ -28,31 +27,32 @@
         cta: "Hubungi saya",
       },
       hero: {
-        eyebrow: "PENGEMBANG WEB & APLIKASI  ·  KARAWANG, ID",
-        headline: "Membangun aplikasi web & mobile yang siap produksi.",
-        focusPrefix: "Keahlian:",
         rotatingRoles: [
+          "Web & Application Developer",
           "JavaScript (ES6+) & TypeScript",
-          "Full-Stack Web & Micro-SaaS",
-          "React, Next.js & REST API Laravel",
-          "Aplikasi Android Ionic & Capacitor",
+          "Full-Stack Next.js & Laravel",
+          "Hybrid Android (Ionic & Capacitor)",
         ],
+        headline: "Membangun aplikasi web & mobile yang siap produksi.",
         intro:
-          "Halo, saya Luthfi Alamsyah Harahap — Web & Application Developer yang merancang platform full-stack berbasis JavaScript, Micro-SaaS, serta aplikasi Android lintas platform dengan arsitektur bersih.",
+          "Halo, saya Luthfi Alamsyah Harahap — pengembang aplikasi web dan Android dari Karawang yang merancang sistem full-stack berbasis JavaScript, Micro-SaaS, serta REST API dengan arsitektur yang rapi dan terukur.",
         primaryBtn: "Lihat proyek",
         secondaryBtn: "GitHub saya",
+        stackLine:
+          "JavaScript (ES6+) · TypeScript · React · Next.js · Laravel · Ionic Android",
       },
       snapshot: {
-        roleBadge: "WEB & APP DEVELOPER",
+        roleBadge: "Web & App Developer",
         caption: "Informatika · UBP Karawang",
-        metric1: "repositori di GitHub",
-        metric2: "full-stack & mobile",
+        metric1: "Proyek GitHub",
+        metric2: "Full-Stack & Mobile",
       },
       work: {
-        eyebrow: "PROYEK GITHUB  /  2025—26",
+        eyebrow: "Portofolio Proyek · 2025—2026",
         title: "Proyek & aplikasi pilihan",
         subtitle:
-          "Seluruh proyek dari repositori GitHub saya — mulai dari aplikasi berbasis JavaScript & TypeScript, sistem keamanan siber, mobile Android, hingga kasir desktop.",
+          "Kumpulan proyek nyata dari repositori GitHub saya — mencakup aplikasi web JavaScript & TypeScript, platform keamanan siber, aplikasi Android, hingga kasir desktop.",
+        allReposBtn: "Semua repositori",
         filters: {
           all: "Semua Proyek",
           js: "JavaScript & TS",
@@ -62,21 +62,21 @@
         },
         cardAction: "Baca studi kasus",
         liveShort: "Live",
-        extraTitle: "REPOSITORI & EKSPERIMEN LAINNYA DI GITHUB",
-        extraBadge: "TOTAL 8 / 8 REPOSITORI PUBLIK",
+        extraTitle: "Repositori & Eksplorasi Lainnya",
+        extraBadge: "Total 8 Repositori Publik",
       },
       about: {
-        eyebrow: "TENTANG SAYA",
+        eyebrow: "Tentang Saya",
         headline: "Kode yang bersih untuk solusi dunia nyata.",
         body:
           "Saya Luthfi Alamsyah Harahap, mahasiswa Informatika di Universitas Buana Perjuangan Karawang sekaligus Web & Application Developer. Dengan fondasi kuat di JavaScript modern (ES6+), TypeScript, dan backend Laravel, saya merancang perangkat lunak end-to-end mulai dari antarmuka interaktif hingga REST API dan aplikasi Android.",
-        eduLabel: "PENDIDIKAN",
+        eduLabel: "Pendidikan",
         eduValue: "Informatika — Universitas Buana Perjuangan Karawang",
-        focusLabel: "FOKUS PENGEMBANGAN",
+        focusLabel: "Fokus Pengembangan",
         focusValue: "JavaScript Web Apps, REST API & Hybrid Android (Ionic)",
-        stat1: "repositori proyek publik",
-        stat2: "aplikasi lintas platform",
-        capHeading: "TECH STACK & KEAHLIAN UTAMA",
+        stat1: "Repositori proyek publik",
+        stat2: "Aplikasi lintas platform",
+        capHeading: "Tech Stack & Keahlian Utama",
         skillGroups: [
           {
             label: "Bahasa Pemrograman Utama",
@@ -113,10 +113,10 @@
         ],
       },
       process: {
-        eyebrow: "CARA SAYA MEMBANGUN",
+        eyebrow: "Cara Kerja",
         title: "Dari ide ke aplikasi siap pakai.",
         subtitle:
-          "Alur pengembangan yang modular, terukur, dan berorientasi pada keandalan produksi.",
+          "Alur pengembangan yang terstruktur, modular, dan mudah dipelihara untuk kebutuhan nyata.",
         steps: [
           {
             num: "01",
@@ -141,21 +141,21 @@
         ],
       },
       contact: {
-        eyebrow: "TERTARIK BERKOLABORASI?",
+        eyebrow: "Mari Berkolaborasi",
         headline: "Mari bangun aplikasi yang berdampak.",
         note:
-          "Terbuka untuk pengembangan web berbasis JavaScript, aplikasi Android, kolaborasi proyek, dan peluang karier.",
+          "Terbuka untuk pengembangan web berbasis JavaScript, aplikasi Android, kolaborasi proyek, maupun peluang karier.",
         cta: "Chat WhatsApp",
       },
       footer: {
         copyright: "© 2026 Luthfi Alamsyah Harahap · Web & Application Developer.",
         email: "Email",
-        backToTop: "Kembali ke atas",
+        backToTop: "Ke atas",
       },
       modal: {
         close: "Tutup",
-        challenge: "TANTANGAN",
-        role: "PERAN & TECH STACK",
+        challenge: "Tantangan",
+        role: "Peran & Tech Stack",
         repoBtn: "Lihat repositori GitHub",
         demoBtn: "Buka Live Demo",
       },
@@ -169,31 +169,32 @@
         cta: "Let's talk",
       },
       hero: {
-        eyebrow: "WEB & APPLICATION DEVELOPER  ·  KARAWANG, ID",
-        headline: "Building reliable, production-ready web & mobile apps.",
-        focusPrefix: "Expertise:",
         rotatingRoles: [
+          "Web & Application Developer",
           "JavaScript (ES6+) & TypeScript",
-          "Full-Stack Web & Micro-SaaS",
-          "React, Next.js & Laravel APIs",
-          "Android Apps with Ionic & Capacitor",
+          "Full-Stack Next.js & Laravel",
+          "Hybrid Android (Ionic & Capacitor)",
         ],
+        headline: "Building reliable, production-ready web & mobile apps.",
         intro:
-          "Hi, I'm Luthfi Alamsyah Harahap — a Web & Application Developer crafting JavaScript-powered full-stack platforms, Micro-SaaS tools, and cross-platform Android apps with clean architecture.",
+          "Hi, I'm Luthfi Alamsyah Harahap — a Web and Android Developer from Karawang crafting JavaScript-powered full-stack platforms, Micro-SaaS tools, and REST APIs with clean, scalable architecture.",
         primaryBtn: "View projects",
         secondaryBtn: "My GitHub",
+        stackLine:
+          "JavaScript (ES6+) · TypeScript · React · Next.js · Laravel · Ionic Android",
       },
       snapshot: {
-        roleBadge: "WEB & APP DEVELOPER",
+        roleBadge: "Web & App Developer",
         caption: "Informatics · UBP Karawang",
-        metric1: "GitHub repositories",
-        metric2: "full-stack & mobile",
+        metric1: "GitHub Projects",
+        metric2: "Full-Stack & Mobile",
       },
       work: {
-        eyebrow: "GITHUB PROJECTS  /  2025—26",
+        eyebrow: "Selected Work · 2025—2026",
         title: "Featured projects & apps",
         subtitle:
-          "All real-world projects from my GitHub — spanning JavaScript & TypeScript web apps, cybersecurity SaaS, Android mobile apps, and desktop POS.",
+          "Real-world software from my GitHub repositories — spanning JavaScript & TypeScript web apps, cybersecurity SaaS, Android apps, and desktop POS.",
+        allReposBtn: "All repositories",
         filters: {
           all: "All Projects",
           js: "JavaScript & TS",
@@ -203,21 +204,21 @@
         },
         cardAction: "Read case study",
         liveShort: "Live",
-        extraTitle: "MORE REPOSITORIES & EXPERIMENTS ON GITHUB",
-        extraBadge: "ALL 8 / 8 PUBLIC REPOSITORIES",
+        extraTitle: "More Repositories & Explorations",
+        extraBadge: "8 Public Repositories Total",
       },
       about: {
-        eyebrow: "ABOUT ME",
+        eyebrow: "About Me",
         headline: "Clean engineering for real-world problems.",
         body:
           "I'm Luthfi Alamsyah Harahap, an Informatics student at Universitas Buana Perjuangan Karawang and a Web & Application Developer. Grounded in modern JavaScript (ES6+), TypeScript, and Laravel backends, I design end-to-end software from interactive web UIs to REST APIs and Android apps.",
-        eduLabel: "EDUCATION",
+        eduLabel: "Education",
         eduValue: "Informatics — Universitas Buana Perjuangan Karawang",
-        focusLabel: "ENGINEERING FOCUS",
+        focusLabel: "Engineering Focus",
         focusValue: "JavaScript Web Apps, REST APIs & Hybrid Android (Ionic)",
-        stat1: "public project repositories",
-        stat2: "cross-platform applications",
-        capHeading: "CORE TECH STACK & CAPABILITIES",
+        stat1: "Public project repositories",
+        stat2: "Cross-platform applications",
+        capHeading: "Core Tech Stack & Capabilities",
         skillGroups: [
           {
             label: "Core Programming Languages",
@@ -254,10 +255,10 @@
         ],
       },
       process: {
-        eyebrow: "HOW I BUILD",
+        eyebrow: "How I Work",
         title: "From concept to production.",
         subtitle:
-          "A structured, modular software engineering workflow built for maintainability.",
+          "A structured, modular software engineering workflow built for long-term maintainability.",
         steps: [
           {
             num: "01",
@@ -282,7 +283,7 @@
         ],
       },
       contact: {
-        eyebrow: "HAVE A PROJECT IN MIND?",
+        eyebrow: "Let's Collaborate",
         headline: "Let's build software that makes an impact.",
         note:
           "Open for JavaScript web development, Android mobile apps, team collaborations, and career opportunities.",
@@ -291,12 +292,12 @@
       footer: {
         copyright: "© 2026 Luthfi Alamsyah Harahap · Web & Application Developer.",
         email: "Email",
-        backToTop: "Back to top",
+        backToTop: "Top",
       },
       modal: {
         close: "Close",
-        challenge: "CHALLENGE",
-        role: "ROLE & TECH STACK",
+        challenge: "Challenge",
+        role: "Role & Tech Stack",
         repoBtn: "View GitHub Repository",
         demoBtn: "Open Live Demo",
       },
@@ -306,10 +307,11 @@
   const PROJECTS = [
     {
       id: "bentengsiber",
-      year: "·  2026",
+      year: "2026",
       categories: ["js", "web", "mobile"],
       previewBg: "#E8F0DD",
       accentColor: "#B9D85C",
+      slug: "bentengsiber.com",
       tags: ["JavaScript / TS", "Next.js 14", "Laravel 10", "Ionic 8"],
       jsTags: ["JavaScript / TS"],
       repoUrl: "https://github.com/luthfialamsyah11/fp-fiberapp",
@@ -317,16 +319,12 @@
       i18n: {
         id: {
           title: "BentengSiber & FiberOps",
-          category: "KEAMANAN SIBER & FSM",
-          previewHeader: "bentengsiber.com",
-          screenTitle: "BentengSiber",
-          screenDetail: "Audit postur keamanan siber pasif & operasional teknisi fiber ISP.",
-          insightLabel: "ARSITEKTUR",
-          insightValue: "Micro-SaaS & APK",
-          metric: "2 Sistem",
-          metricNote: "Web & Android",
-          summary: "Platform audit keamanan siber pasif & operasional teknisi fiber ISP.",
-          csBadge: "·  PRODUKSI · BENTENGSIBER.COM",
+          category: "Keamanan Siber & FSM",
+          badge: "Produksi",
+          highlight: "Micro-SaaS + APK",
+          summary:
+            "Platform audit postur keamanan siber pasif yang terintegrasi dengan sistem operasional teknisi fiber ISP.",
+          csBadge: "· Produksi · bentengsiber.com",
           csSummary:
             "Monorepo hibrida yang menyatukan Micro-SaaS pemindai keamanan siber pasif dan sistem manajemen teknisi lapangan (FSM) untuk jaringan fiber ISP.",
           challenge:
@@ -344,16 +342,12 @@
         },
         en: {
           title: "BentengSiber & FiberOps",
-          category: "CYBERSECURITY & FSM",
-          previewHeader: "bentengsiber.com",
-          screenTitle: "BentengSiber",
-          screenDetail: "Passive security posture scanner & ISP fiber field operations.",
-          insightLabel: "ARCHITECTURE",
-          insightValue: "Micro-SaaS & APK",
-          metric: "2 Systems",
-          metricNote: "Web & Android",
-          summary: "Passive security posture scanner Micro-SaaS & ISP fiber field service ecosystem.",
-          csBadge: "·  PRODUCTION · BENTENGSIBER.COM",
+          category: "Cybersecurity & FSM",
+          badge: "Production",
+          highlight: "Micro-SaaS + APK",
+          summary:
+            "Passive cybersecurity posture scanner integrated with an ISP fiber technician field service ecosystem.",
+          csBadge: "· Production · bentengsiber.com",
           csSummary:
             "A hybrid monorepo uniting a passive cybersecurity compliance Micro-SaaS scanner and a Field Service Management (FSM) platform for fiber ISP technicians.",
           challenge:
@@ -373,10 +367,11 @@
     },
     {
       id: "presensi-kp",
-      year: "·  2026",
+      year: "2026",
       categories: ["js", "web"],
       previewBg: "#DDEAF4",
       accentColor: "#84B4D1",
+      slug: "absensi-kp.vercel.app",
       tags: ["JavaScript / TS", "React 19", "Firebase"],
       jsTags: ["JavaScript / TS"],
       repoUrl: "https://github.com/luthfialamsyah11/absensi-kp",
@@ -384,16 +379,12 @@
       i18n: {
         id: {
           title: "Presensi KP",
-          category: "APLIKASI WEB",
-          previewHeader: "absensi-kp-theta.vercel.app",
-          screenTitle: "Presensi KP",
-          screenDetail: "Presensi GPS harian, jadwal kerja, & logbook Kerja Praktik.",
-          insightLabel: "EKSPOR LAPORAN",
-          insightValue: "PDF · HTML · CSV",
-          metric: "Live App",
-          metricNote: "Vercel & Firebase",
-          summary: "Aplikasi presensi harian, logbook kegiatan, & laporan A4 Kerja Praktik.",
-          csBadge: "·  LIVE · VERCEL & FIREBASE",
+          category: "Aplikasi Web",
+          badge: "Live Web",
+          highlight: "PDF · HTML · CSV",
+          summary:
+            "Aplikasi web presensi GPS harian, penjadwalan kerja, logbook kegiatan, dan ekspor laporan resmi A4 Kerja Praktik.",
+          csBadge: "· Live · Vercel & Firebase",
           csSummary:
             "Aplikasi web presensi harian, logbook kegiatan, penjadwalan kerja, dan dokumentasi proyek Kerja Praktik UBP Karawang dengan isolasi data per akun Google.",
           challenge:
@@ -411,16 +402,12 @@
         },
         en: {
           title: "Presensi KP",
-          category: "WEB APPLICATION",
-          previewHeader: "absensi-kp-theta.vercel.app",
-          screenTitle: "Presensi KP",
-          screenDetail: "Daily GPS check-in, shift schedules & internship logbook.",
-          insightLabel: "REPORT EXPORT",
-          insightValue: "PDF · HTML · CSV",
-          metric: "Live App",
-          metricNote: "Vercel & Firebase",
-          summary: "Daily GPS attendance, activity logbook, & official A4 internship report app.",
-          csBadge: "·  LIVE · VERCEL & FIREBASE",
+          category: "Web Application",
+          badge: "Live Web",
+          highlight: "PDF · HTML · CSV",
+          summary:
+            "Daily GPS attendance, shift scheduling, activity logbook, and instant A4 internship report web application.",
+          csBadge: "· Live · Vercel & Firebase",
           csSummary:
             "A multi-account web application for daily internship attendance, activity logbooks, shift schedules, and project documentation at UBP Karawang.",
           challenge:
@@ -440,10 +427,11 @@
     },
     {
       id: "buku-tamu",
-      year: "·  2026",
+      year: "2026",
       categories: ["js", "web"],
       previewBg: "#F4D7C8",
       accentColor: "#E8A27C",
+      slug: "sistem-buku-tamu",
       tags: ["Laravel API", "Ionic 9", "ExcelJS"],
       jsTags: ["ExcelJS"],
       repoUrl: "https://github.com/luthfialamsyah11/sistem-buku-tamu",
@@ -451,16 +439,12 @@
       i18n: {
         id: {
           title: "Sistem Buku Tamu",
-          category: "SISTEM FULL-STACK",
-          previewHeader: "Laravel API · Ionic",
-          screenTitle: "Buku Tamu Digital",
-          screenDetail: "Pencatatan pengunjung, jadwal ruang rapat, & tiket IT Support.",
-          insightLabel: "MODUL UTAMA",
-          insightValue: "RBAC & ExcelJS",
-          metric: "REST API",
-          metricNote: "Multi-Role",
-          summary: "Sistem buku tamu digital, reservasi ruang rapat, & tiket IT Support.",
-          csBadge: "·  FULL-STACK · REST API",
+          category: "Sistem Full-Stack",
+          badge: "REST API",
+          highlight: "RBAC + ExcelJS",
+          summary:
+            "Platform resepsionis digital terpadu untuk pencatatan tamu kantor, reservasi ruang rapat, dan tiket IT Support.",
+          csBadge: "· Full-Stack · Laravel REST API",
           csSummary:
             "Platform resepsionis dan operasional kantor digital yang mengintegrasikan pencatatan pengunjung, jadwal ruang rapat, dan tiket bantuan IT Support.",
           challenge:
@@ -478,16 +462,12 @@
         },
         en: {
           title: "Digital Guestbook System",
-          category: "FULL-STACK SYSTEM",
-          previewHeader: "Laravel API · Ionic",
-          screenTitle: "Office Guestbook",
-          screenDetail: "Visitor check-ins, meeting room booking & IT Support tickets.",
-          insightLabel: "CORE ENGINE",
-          insightValue: "RBAC & ExcelJS",
-          metric: "REST API",
-          metricNote: "Multi-Role",
-          summary: "Digital visitor check-in, meeting room reservation, & IT Support ticketing.",
-          csBadge: "·  FULL-STACK · REST API",
+          category: "Full-Stack System",
+          badge: "REST API",
+          highlight: "RBAC + ExcelJS",
+          summary:
+            "Unified front-desk operations platform for office visitor check-ins, meeting room booking, and IT Support tickets.",
+          csBadge: "· Full-Stack · Laravel REST API",
           csSummary:
             "An integrated digital front-desk and office operations platform unifying visitor check-ins, meeting room scheduling, and internal IT Support tickets.",
           challenge:
@@ -507,10 +487,11 @@
     },
     {
       id: "ionic-fiber",
-      year: "·  2026",
+      year: "2026",
       categories: ["js", "mobile"],
       previewBg: "#D7F0EA",
       accentColor: "#74C6B3",
+      slug: "ionic_fiber",
       tags: ["JavaScript ES6+", "Ionic", "Capacitor"],
       jsTags: ["JavaScript ES6+"],
       repoUrl: "https://github.com/luthfialamsyah11/ionic_fiber",
@@ -518,16 +499,12 @@
       i18n: {
         id: {
           title: "FiberOps Mobile & Portal",
-          category: "APLIKASI MOBILE",
-          previewHeader: "JavaScript · Ionic",
-          screenTitle: "FiberOps UI",
-          screenDetail: "Portal publik interaktif JavaScript & aplikasi Android teknisi.",
-          insightLabel: "PLATFORM",
-          insightValue: "PWA & Capacitor",
-          metric: "Android",
-          metricNote: "3-Tier UI",
-          summary: "Aplikasi mobile teknisi ISP & portal publik interaktif berbasis JavaScript.",
-          csBadge: "·  HYBRID MOBILE · CAPACITOR",
+          category: "Aplikasi Mobile",
+          badge: "Android",
+          highlight: "PWA + Capacitor",
+          summary:
+            "Ekosistem antarmuka tiga lapis mencakup portal publik interaktif JavaScript dan aplikasi Android teknisi ISP.",
+          csBadge: "· Hybrid Mobile · Capacitor",
           csSummary:
             "Arsitektur antarmuka tiga lapis yang mencakup landing page interaktif JavaScript Sci-Fi Neon, panel login admin Blade, dan aplikasi Android teknisi lapangan.",
           challenge:
@@ -545,16 +522,12 @@
         },
         en: {
           title: "FiberOps Mobile & Portal",
-          category: "HYBRID MOBILE APP",
-          previewHeader: "JavaScript · Ionic",
-          screenTitle: "FiberOps UI",
-          screenDetail: "Interactive JavaScript public portal & technician Android app.",
-          insightLabel: "PLATFORM",
-          insightValue: "PWA & Capacitor",
-          metric: "Android",
-          metricNote: "3-Tier UI",
-          summary: "ISP technician Android/PWA app & interactive JavaScript Sci-Fi portal.",
-          csBadge: "·  HYBRID MOBILE · CAPACITOR",
+          category: "Hybrid Mobile App",
+          badge: "Android",
+          highlight: "PWA + Capacitor",
+          summary:
+            "Three-tier frontend ecosystem combining an interactive JavaScript portal and a Capacitor Android technician app.",
+          csBadge: "· Hybrid Mobile · Capacitor",
           csSummary:
             "A three-tier frontend ecosystem featuring an interactive JavaScript Sci-Fi Neon public portal, a Blade admin login suite, and an Android field technician app.",
           challenge:
@@ -574,10 +547,11 @@
     },
     {
       id: "skyglass-cuaca",
-      year: "·  2026",
+      year: "2026",
       categories: ["js", "mobile"],
       previewBg: "#E7E2F6",
       accentColor: "#A798DE",
+      slug: "skyglass-apk",
       tags: ["Ionic 8", "TypeScript / JS", "Geolocation"],
       jsTags: ["TypeScript / JS"],
       repoUrl: "https://github.com/luthfialamsyah11/UTS-APPS",
@@ -585,16 +559,12 @@
       i18n: {
         id: {
           title: "SkyGlass Cuaca",
-          category: "APLIKASI ANDROID",
-          previewHeader: "UTS-APPS · APK",
-          screenTitle: "SkyGlass",
-          screenDetail: "Prakiraan cuaca lokal real-time berbasis sensor GPS perangkat.",
-          insightLabel: "FITUR NATIVE",
-          insightValue: "GPS & Haptics",
-          metric: "v1.0.1",
-          metricNote: "Android APK",
-          summary: "Aplikasi prakiraan cuaca Android berbasis geolokasi GPS real-time.",
-          csBadge: "·  ANDROID APK · GEOLOCATION",
+          category: "Aplikasi Android",
+          badge: "APK v1.0",
+          highlight: "GPS & Haptics",
+          summary:
+            "Aplikasi prakiraan cuaca lokal Android berbasis sensor geolokasi GPS real-time dengan umpan balik haptics.",
+          csBadge: "· Android APK · Geolocation",
           csSummary:
             "Aplikasi mobile Android (SkyGlass / RamalanCuaca) yang menyajikan informasi cuaca terkini secara akurat berdasarkan sensor lokasi perangkat pengguna.",
           challenge:
@@ -612,16 +582,12 @@
         },
         en: {
           title: "SkyGlass Weather",
-          category: "ANDROID APPLICATION",
-          previewHeader: "UTS-APPS · APK",
-          screenTitle: "SkyGlass",
-          screenDetail: "Real-time local weather forecast powered by device GPS sensor.",
-          insightLabel: "NATIVE BRIDGE",
-          insightValue: "GPS & Haptics",
-          metric: "v1.0.1",
-          metricNote: "Android APK",
-          summary: "Real-time GPS geolocation weather forecast Android app with native haptics.",
-          csBadge: "·  ANDROID APK · GEOLOCATION",
+          category: "Android Application",
+          badge: "APK v1.0",
+          highlight: "GPS & Haptics",
+          summary:
+            "Real-time GPS geolocation weather forecast Android application featuring native touch haptic feedback.",
+          csBadge: "· Android APK · Geolocation",
           csSummary:
             "An Android weather forecast application (SkyGlass / RamalanCuaca) delivering real-time local conditions powered by native device geolocation.",
           challenge:
@@ -641,10 +607,11 @@
     },
     {
       id: "pos-bangunan",
-      year: "·  2025",
+      year: "2025",
       categories: ["desktop"],
       previewBg: "#F6ECCF",
       accentColor: "#E0BD68",
+      slug: "struktur-data",
       tags: ["Python", "Tkinter GUI", "CSV"],
       jsTags: [],
       repoUrl: "https://github.com/luthfialamsyah11/struktur-data",
@@ -652,16 +619,12 @@
       i18n: {
         id: {
           title: "POS Toko Bangunan",
-          category: "APLIKASI DESKTOP",
-          previewHeader: "Python · Tkinter GUI",
-          screenTitle: "Maju Jaya POS",
-          screenDetail: "Manajemen inventaris material, kasir, & cetak struk instan.",
-          insightLabel: "OPERASIONAL",
-          insightValue: "Stok & Struk",
-          metric: "Desktop",
-          metricNote: "Offline CRUD",
-          summary: "Aplikasi desktop inventaris & kasir toko bangunan dengan cetak struk instan.",
-          csBadge: "·  DESKTOP APP · PYTHON GUI",
+          category: "Aplikasi Desktop",
+          badge: "Desktop",
+          highlight: "Stok & Struk",
+          summary:
+            "Aplikasi desktop manajemen inventaris material dan kasir toko bangunan dengan fitur cetak struk instan.",
+          csBadge: "· Desktop App · Python GUI",
           csSummary:
             "Aplikasi desktop kasir dan manajemen stok untuk Toko Bangunan Maju Jaya yang memadukan struktur data terurut, validasi stok otomatis, dan pencetakan struk.",
           challenge:
@@ -678,16 +641,12 @@
         },
         en: {
           title: "Building Store POS",
-          category: "DESKTOP POS APP",
-          previewHeader: "Python · Tkinter GUI",
-          screenTitle: "Maju Jaya POS",
-          screenDetail: "Building material inventory, checkout & instant receipt print.",
-          insightLabel: "OPERATIONS",
-          insightValue: "Stock & Receipt",
-          metric: "Desktop",
-          metricNote: "Offline CRUD",
-          summary: "Desktop building-supply inventory & point-of-sale app with instant receipts.",
-          csBadge: "·  DESKTOP APP · PYTHON GUI",
+          category: "Desktop POS App",
+          badge: "Desktop",
+          highlight: "Stock & Receipt",
+          summary:
+            "Offline desktop inventory management and point-of-sale system for building supplies with instant receipts.",
+          csBadge: "· Desktop App · Python GUI",
           csSummary:
             "A desktop inventory management and point-of-sale application for Toko Bangunan Maju Jaya featuring live stock validation and receipt printing.",
           challenge:
@@ -709,28 +668,28 @@
   const EXTRA_REPOS = [
     {
       url: "https://github.com/luthfialamsyah11/pbo-1214-a-Luthfi-",
-      meta: "PHP 8 · OOP · NAMESPACES · 2025",
+      meta: "PHP 8 · OOP · Namespaces · 2025",
       i18n: {
         id: {
-          title: "Modul Arsitektur OOP PHP (pbo-1214-a-Luthfi-)",
+          title: "Modul Arsitektur OOP PHP",
           desc: "Eksplorasi pemrograman berorientasi objek, enkapsulasi class, static method, dan struktur namespace modular di PHP.",
         },
         en: {
-          title: "PHP OOP Architecture Lab (pbo-1214-a-Luthfi-)",
+          title: "PHP OOP Architecture Lab",
           desc: "Object-oriented programming exploration covering class encapsulation, static methods, and modular PHP namespaces.",
         },
       },
     },
     {
       url: "https://github.com/luthfialamsyah11/luthfialamsyah11",
-      meta: "PYTHON · GITHUB ACTIONS · DYNAMIC SVG · 2026",
+      meta: "Python · GitHub Actions · Dynamic SVG · 2026",
       i18n: {
         id: {
-          title: "GitHub Analytics & SVG Engine (luthfialamsyah11)",
+          title: "GitHub Analytics & SVG Engine",
           desc: "Mesin otomasi pembaruan statistik kontribusi GitHub dan generator dashboard SVG bertema dark-glass terjadwal via CI/CD.",
         },
         en: {
-          title: "GitHub Analytics & SVG Engine (luthfialamsyah11)",
+          title: "GitHub Analytics & SVG Engine",
           desc: "Automated GitHub contribution analytics updater and scheduled dark-glass SVG dashboard generator via CI/CD workflows.",
         },
       },
@@ -792,68 +751,11 @@
   }
 
   /* ==========================================================================
-     5. Mobile Navigation Drawer
+     5. Mobile Navigation & Calm Role Text Rotator
      ========================================================================== */
   function setMobileMenuOpen(isOpen) {
-    if (!dom.mobileMenuToggle || !dom.mobileNavDrawer) return;
     dom.mobileMenuToggle.setAttribute("aria-expanded", String(isOpen));
     dom.mobileNavDrawer.hidden = !isOpen;
-  }
-
-  /* ==========================================================================
-     6. Slow, Calm Text Animations
-     ========================================================================== */
-  const wordObserver =
-    "IntersectionObserver" in window
-      ? new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("is-words-visible");
-                wordObserver.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.2 }
-        )
-      : null;
-
-  function hydrateAnimatedWords(el, immediate) {
-    const rawText = (el.textContent || "").trim();
-    if (!rawText) return;
-
-    if (prefersReducedMotion) {
-      el.textContent = rawText;
-      el.classList.add("is-words-visible");
-      return;
-    }
-
-    el.classList.remove("is-words-visible");
-    el.innerHTML = rawText
-      .split(/\s+/)
-      .map(
-        (word, idx) =>
-          `<span class="anim-word" style="--word-delay: ${
-            idx * ANIM_TIMING.WORD_STAGGER_MS
-          }ms;">${escapeHtml(word)}</span>`
-      )
-      .join(" ");
-
-    if (immediate || !wordObserver) {
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          el.classList.add("is-words-visible");
-        });
-      });
-    } else {
-      wordObserver.observe(el);
-    }
-  }
-
-  function refreshAnimatedHeadings(isLangSwitch) {
-    document.querySelectorAll("[data-animate-words='true']").forEach((el) => {
-      hydrateAnimatedWords(el, el.id === "hero-headline" || isLangSwitch);
-    });
   }
 
   let roleIntervalId = null;
@@ -861,7 +763,6 @@
   let roleIndex = 0;
 
   function startCalmRoleRotator() {
-    if (!dom.heroRotatingRole) return;
     if (roleIntervalId) clearInterval(roleIntervalId);
     if (roleFadeTimeoutId) clearTimeout(roleFadeTimeoutId);
 
@@ -887,7 +788,7 @@
   }
 
   /* ==========================================================================
-     7. Section Renderers
+     6. Section Renderers
      ========================================================================== */
   function getFilteredProjects() {
     if (currentFilter === "all") return PROJECTS;
@@ -956,23 +857,19 @@
                   <span class="window-dot" style="background-color: ${proj.accentColor};"></span>
                   <span class="window-dot"></span>
                   <span class="window-dot"></span>
-                  <span class="preview-label">${escapeHtml(d.previewHeader)}</span>
+                  <span class="preview-slug">${escapeHtml(proj.slug)}</span>
                 </div>
-                <span class="preview-metric-pill" style="background-color: ${proj.accentColor};">
-                  ${escapeHtml(d.metric)}
+                <span class="preview-badge" style="background-color: ${proj.accentColor};">
+                  ${escapeHtml(d.badge)}
                 </span>
               </div>
 
-              <div class="product-screen">
-                <div class="screen-top-row">
-                  <p class="screen-title">${escapeHtml(d.screenTitle)}</p>
-                  <span class="screen-note">${escapeHtml(d.metricNote)}</span>
+              <div class="preview-canvas" aria-hidden="true">
+                <div class="wireframe-lines">
+                  <span class="wf-bar wf-bar--short" style="background-color: ${proj.accentColor};"></span>
+                  <span class="wf-bar wf-bar--long"></span>
                 </div>
-                <p class="screen-detail">${escapeHtml(d.screenDetail)}</p>
-                <div class="preview-insight">
-                  <span class="insight-label">${escapeHtml(d.insightLabel)}</span>
-                  <span class="insight-value">${escapeHtml(d.insightValue)}</span>
-                </div>
+                <span class="preview-highlight">${escapeHtml(d.highlight)}</span>
               </div>
             </div>
 
@@ -1072,7 +969,7 @@
   }
 
   /* ==========================================================================
-     8. Case Study Modal
+     7. Case Study Modal
      ========================================================================== */
   function populateModal(projectId) {
     const proj = PROJECTS.find((p) => p.id === projectId);
@@ -1151,7 +1048,7 @@
   }
 
   /* ==========================================================================
-     9. Language Switcher
+     8. Language Switcher
      ========================================================================== */
   function applyLanguage(lang) {
     const nextLang = lang === "en" ? "en" : "id";
@@ -1183,7 +1080,6 @@
       btn.setAttribute("aria-pressed", String(isActive));
     });
 
-    refreshAnimatedHeadings(isSwitch);
     startCalmRoleRotator();
     renderProjectFilters();
     renderProjects();
@@ -1199,7 +1095,7 @@
   }
 
   /* ==========================================================================
-     10. Scroll Observers & Event Listeners
+     9. Scroll Observers & Event Listeners
      ========================================================================== */
   function initScrollReveal() {
     const scrollEls = document.querySelectorAll(".reveal-on-scroll");
@@ -1217,7 +1113,7 @@
           }
         });
       },
-      { threshold: 0.14, rootMargin: "0px 0px -36px 0px" }
+      { threshold: 0.12, rootMargin: "0px 0px -32px 0px" }
     );
 
     scrollEls.forEach((el) => observer.observe(el));
