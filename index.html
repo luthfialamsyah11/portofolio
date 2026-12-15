@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luthfi Alamsyah Harahap — Web &amp; Application Developer</title>
+  <meta
+    name="description"
+    content="Portofolio Luthfi Alamsyah Harahap — Web &amp; Application Developer dengan keahlian JavaScript, TypeScript, React, Next.js, Laravel, dan aplikasi Android Ionic."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='10' fill='%23D8F36A'/%3E%3Ctext x='17' y='23.5' text-anchor='middle' font-family='Inter,sans-serif' font-weight='800' font-size='18' fill='%2317201D'%3EL%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Header -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-wrapper">
+      <div class="nav-row">
+        <a href="#top" class="wordmark" aria-label="Luthfi Alamsyah Harahap">
+          <span class="monogram" aria-hidden="true">L</span>
+          <span class="wordmark-label">LUTHFI ALAMSYAH</span>
+        </a>
+
+        <nav class="section-links section-links--desktop" aria-label="Primary">
+          <a href="#work" data-nav-link="work" data-i18n="nav.projects">Proyek</a>
+          <a href="#about" data-nav-link="about" data-i18n="nav.about">Tentang</a>
+          <a href="#process" data-nav-link="process" data-i18n="nav.process">Proses</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div class="lang-switcher" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">
+              ID
+            </button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+
+          <a href="#contact" class="pill-btn pill-btn--dark nav-cta--desktop">
+            <span data-i18n="nav.cta">Hubungi saya</span>
+            <span class="btn-arrow btn-arrow--lime" aria-hidden="true">↗</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="hamburger-bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-links">
+          <a href="#work" data-nav-link="work" data-i18n="nav.projects">Proyek</a>
+          <a href="#about" data-nav-link="about" data-i18n="nav.about">Tentang</a>
+          <a href="#process" data-nav-link="process" data-i18n="nav.process">Proses</a>
+          <a href="https://github.com/luthfialamsyah11" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+        <a href="#contact" class="pill-btn pill-btn--dark mobile-nav-cta">
+          <span data-i18n="nav.cta">Hubungi saya</span>
+          <span class="btn-arrow btn-arrow--lime" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-section">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p
+            class="eyebrow eyebrow--olive reveal-item"
+            style="--reveal-delay: 0ms;"
+            data-i18n="hero.eyebrow"
+          >
+            PENGEMBANG WEB &amp; APLIKASI &nbsp;·&nbsp; KARAWANG, ID
+          </p>
+
+          <h1
+            id="hero-headline"
+            class="hero-headline"
+            data-animate-words="true"
+            data-i18n="hero.headline"
+          >
+            Membangun aplikasi web &amp; mobile yang siap produksi.
+          </h1>
+
+          <div class="hero-specialty-row reveal-item" style="--reveal-delay: 380ms;">
+            <span class="specialty-label" data-i18n="hero.focusPrefix">Keahlian:</span>
+            <span id="hero-rotating-role" class="specialty-text">
+              JavaScript (ES6+) &amp; TypeScript
+            </span>
+          </div>
+
+          <p
+            class="hero-intro reveal-item"
+            style="--reveal-delay: 560ms;"
+            data-i18n="hero.intro"
+          >
+            Halo, saya Luthfi Alamsyah Harahap — Web &amp; Application Developer yang merancang platform full-stack berbasis JavaScript, Micro-SaaS, serta aplikasi Android lintas platform dengan arsitektur bersih.
+          </p>
+
+          <div class="hero-actions reveal-item" style="--reveal-delay: 740ms;">
+            <a href="#work" class="pill-btn pill-btn--dark pill-btn--lg">
+              <span data-i18n="hero.primaryBtn">Lihat proyek</span>
+              <span class="btn-arrow btn-arrow--lime" aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://github.com/luthfialamsyah11"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pill-btn pill-btn--outline pill-btn--lg"
+            >
+              <span data-i18n="hero.secondaryBtn">GitHub saya</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-tech-strip reveal-item" style="--reveal-delay: 900ms;">
+            <span class="tech-pill tech-pill--js">
+              <span class="js-badge" aria-hidden="true">JS</span>
+              JavaScript (ES6+)
+            </span>
+            <span class="tech-pill">TypeScript</span>
+            <span class="tech-pill">React &amp; Next.js</span>
+            <span class="tech-pill">Laravel</span>
+            <span class="tech-pill">Ionic Android</span>
+          </div>
+        </div>
+
+        <aside
+          class="snapshot-card spotlight-card reveal-item"
+          style="--reveal-delay: 220ms;"
+          aria-label="Profil Luthfi Alamsyah Harahap"
+        >
+          <div class="profile-image-frame">
+            <picture class="profile-picture">
+              <source media="(max-width: 600px)" srcset="./assets/profile-mobile.jpg" />
+              <img
+                src="./assets/profile-clear.jpg"
+                alt="Luthfi Alamsyah Harahap"
+                class="profile-portrait-img"
+                width="510"
+                height="536"
+                loading="eager"
+                decoding="async"
+              />
+            </picture>
+          </div>
+
+          <div class="profile-meta-bar">
+            <p class="profile-eyebrow" data-i18n="snapshot.roleBadge">WEB &amp; APP DEVELOPER</p>
+            <p class="profile-name">Luthfi Alamsyah Harahap</p>
+            <p class="profile-sub" data-i18n="snapshot.caption">Informatika · UBP Karawang</p>
+          </div>
+
+          <div class="snapshot-metrics">
+            <div class="metric-card metric-card--lime">
+              <span class="metric-value">08</span>
+              <span class="metric-caption" data-i18n="snapshot.metric1">repositori di GitHub</span>
+            </div>
+            <div class="metric-card metric-card--dark">
+              <span class="metric-value">Web &amp; APK</span>
+              <span class="metric-caption" data-i18n="snapshot.metric2">full-stack &amp; mobile</span>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/luthfialamsyah11"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="snapshot-footer"
+          >
+            <span>github.com/luthfialamsyah11</span>
+            <span class="snapshot-arrow" aria-hidden="true">↗</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="work-section">
+      <div class="container">
+        <div class="work-heading reveal-on-scroll">
+          <div class="work-intro">
+            <p class="eyebrow eyebrow--olive" data-i18n="work.eyebrow">
+              PROYEK GITHUB &nbsp;/&nbsp; 2025—26
+            </p>
+            <h2 class="section-title" data-animate-words="true" data-i18n="work.title">
+              Proyek &amp; aplikasi pilihan
+            </h2>
+            <p class="section-subtitle" data-i18n="work.subtitle">
+              Seluruh proyek dari repositori GitHub saya — mulai dari aplikasi berbasis JavaScript &amp; TypeScript, sistem keamanan siber, mobile Android, hingga kasir desktop.
+            </p>
+          </div>
+
+          <a
+            href="https://github.com/luthfialamsyah11?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pill-btn pill-btn--paper work-all-link"
+          >
+            <span>github.com/luthfialamsyah11</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div
+          id="project-filters"
+          class="project-filters reveal-on-scroll"
+          role="tablist"
+          aria-label="Filter proyek"
+        ></div>
+
+        <div id="project-grid" class="project-grid"></div>
+
+        <div class="extra-repos-panel reveal-on-scroll">
+          <div class="extra-repos-header">
+            <span class="extra-repos-title" data-i18n="work.extraTitle">
+              REPOSITORI &amp; EKSPERIMEN LAINNYA DI GITHUB
+            </span>
+            <span class="extra-repos-badge" data-i18n="work.extraBadge">
+              TOTAL 8 / 8 REPOSITORI PUBLIK
+            </span>
+          </div>
+          <div id="extra-repos-grid" class="extra-repos-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-intro reveal-on-scroll">
+          <p class="eyebrow eyebrow--lime" data-i18n="about.eyebrow">TENTANG SAYA</p>
+          <h2 class="about-headline" data-animate-words="true" data-i18n="about.headline">
+            Kode yang bersih untuk solusi dunia nyata.
+          </h2>
+          <p class="about-body" data-i18n="about.body">
+            Saya Luthfi Alamsyah Harahap, mahasiswa Informatika di Universitas Buana Perjuangan Karawang sekaligus Web &amp; Application Developer. Dengan fondasi kuat di JavaScript modern (ES6+), TypeScript, dan backend Laravel, saya merancang perangkat lunak end-to-end mulai dari antarmuka interaktif hingga REST API dan aplikasi Android.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-label" data-i18n="about.eduLabel">PENDIDIKAN</span>
+              <span class="highlight-val" data-i18n="about.eduValue">
+                Informatika — Universitas Buana Perjuangan Karawang
+              </span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label" data-i18n="about.focusLabel">FOKUS PENGEMBANGAN</span>
+              <span class="highlight-val" data-i18n="about.focusValue">
+                JavaScript Web Apps, REST API &amp; Hybrid Android (Ionic)
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-details reveal-on-scroll">
+          <div class="stats-row">
+            <div class="stat-card spotlight-card">
+              <span class="stat-value">08</span>
+              <span class="stat-caption" data-i18n="about.stat1">repositori proyek publik</span>
+            </div>
+            <div class="stat-card spotlight-card">
+              <span class="stat-value">Web &amp; APK</span>
+              <span class="stat-caption" data-i18n="about.stat2">aplikasi lintas platform</span>
+            </div>
+          </div>
+
+          <div class="capabilities-card spotlight-card">
+            <p class="capabilities-heading" data-i18n="about.capHeading">
+              TECH STACK &amp; KEAHLIAN UTAMA
+            </p>
+            <div id="skills-matrix" class="skills-matrix"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="approach-section">
+      <div class="container">
+        <div class="approach-heading reveal-on-scroll">
+          <p class="eyebrow eyebrow--olive" data-i18n="process.eyebrow">CARA SAYA MEMBANGUN</p>
+          <h2 class="section-title" data-animate-words="true" data-i18n="process.title">
+            Dari ide ke aplikasi siap pakai.
+          </h2>
+          <p class="section-subtitle" data-i18n="process.subtitle">
+            Alur pengembangan yang modular, terukur, dan berorientasi pada keandalan produksi.
+          </p>
+        </div>
+
+        <div id="process-steps" class="process-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-panel reveal-on-scroll">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow--dark" data-i18n="contact.eyebrow">TERTARIK BERKOLABORASI?</p>
+          <h2 class="contact-headline" data-i18n="contact.headline">
+            Mari bangun aplikasi yang berdampak.
+          </h2>
+          <p class="contact-note" data-i18n="contact.note">
+            Terbuka untuk pengembangan web berbasis JavaScript, aplikasi Android, kolaborasi proyek, dan peluang karier.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a
+            href="https://wa.me/6281223554539"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pill-btn pill-btn--dark pill-btn--xl"
+          >
+            <span data-i18n="contact.cta">Chat WhatsApp</span>
+            <span class="btn-arrow btn-arrow--lime" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p class="copyright" data-i18n="footer.copyright">
+        © 2026 Luthfi Alamsyah Harahap · Web &amp; Application Developer.
+      </p>
+
+      <div class="social-links">
+        <a href="https://github.com/luthfialamsyah11" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+        <a
+          href="https://www.linkedin.com/in/luthfi-alamsyah-88763044a"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn ↗
+        </a>
+        <a href="https://www.instagram.com/__alamsyah11/" target="_blank" rel="noopener noreferrer">
+          Instagram ↗
+        </a>
+        <a href="https://wa.me/6281223554539" target="_blank" rel="noopener noreferrer">
+          WhatsApp ↗
+        </a>
+        <a href="mailto:luthfiharahap81@gmail.com">
+          <span data-i18n="footer.email">Email</span> ↗
+        </a>
+        <button type="button" id="back-to-top" class="back-to-top-btn">
+          <span data-i18n="footer.backToTop">Kembali ke atas</span>
+          <span class="btn-arrow--lime" aria-hidden="true">↑</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div
+    id="case-study-overlay"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="case-study-modal">
+      <header class="modal-header">
+        <div class="modal-identity">
+          <span id="modal-accent-dot" class="accent-marker"></span>
+          <span id="modal-category" class="modal-category"></span>
+          <span id="modal-badge" class="modal-badge"></span>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close-btn" data-close-modal>
+          <span data-i18n="modal.close">Tutup</span>
+          <span class="close-icon" aria-hidden="true">×</span>
+        </button>
+      </header>
+
+      <div class="modal-intro">
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-summary" class="modal-summary"></p>
+      </div>
+
+      <div class="modal-context-grid">
+        <div class="challenge-card">
+          <p class="context-label context-label--lime" data-i18n="modal.challenge">TANTANGAN</p>
+          <p id="modal-challenge" class="challenge-copy"></p>
+        </div>
+        <div class="role-card">
+          <p class="context-label context-label--muted" data-i18n="modal.role">
+            PERAN &amp; TECH STACK
+          </p>
+          <p id="modal-role" class="role-copy"></p>
+        </div>
+      </div>
+
+      <div id="modal-timeline" class="modal-timeline-grid"></div>
+
+      <div class="modal-outcome-card">
+        <span class="outcome-num">04</span>
+        <p id="modal-outcome-title" class="outcome-title"></p>
+        <p id="modal-outcome-detail" class="outcome-detail"></p>
+      </div>
+
+      <footer id="modal-links" class="modal-links"></footer>
+    </article>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
